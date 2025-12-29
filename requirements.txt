@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# LLM Clients (optional - install based on your provider)
+openai>=1.54.0
+anthropic>=0.39.0
+
+# HTTP Client
+aiohttp==3.10.10
+
+# Logging
+python-json-logger==2.0.7
